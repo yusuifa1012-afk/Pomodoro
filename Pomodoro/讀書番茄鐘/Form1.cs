@@ -28,8 +28,9 @@ namespace 讀書番茄鐘
             lblMsg.Text = "開始吧!";
             lblTime.BackColor = SystemColors.Menu;
             lbx.Text = null;
-            timer1.Interval = 1000;
+            timer1.Interval = 100;
             timer1.Enabled = false;
+            btnPause.Enabled = false;
             if (int.TryParse(m, out mTry) && mTry > 0)
             {
                 if (int.Parse(m) > 30) m = "30";
@@ -50,7 +51,7 @@ namespace 讀書番茄鐘
         {
             tbx.Enabled = true;
             btnOk.Enabled = true;
-            btnPause.Enabled = true;
+            btnPause.Enabled = false;
             btnStart.Enabled = true;
             tbx.Text = null;
             label2.Text = "----------";
@@ -90,6 +91,7 @@ namespace 讀書番茄鐘
         private void btnStart_Click(object sender, EventArgs e)
         {
             tbx.Text = null;//清空裡面的文字，因為在讀書時不想讓使用者分心
+            btnPause.Enabled = true;//開始後才能有暫停的功能
             btnOk.Enabled = false;//在讀書時把無關的按鍵功能關掉
             tbx.Enabled = false;//在讀書時把無關的按鍵功能關掉
             timer1.Enabled = true;//因為暫停時要把倒數計時的功能暫停，但這裡要重新開啟
@@ -148,7 +150,7 @@ namespace 讀書番茄鐘
                     porgress = int.Parse(m) * 60;//接下來是讀書時間，換讀書時間的總秒數
                     label2.Text = "----------";//重置進度條
                     get++;//讀完一輪加一 給使用者紀錄讀幾輪
-                    btnPause.Enabled = true;//讀書時間功能打開
+                    btnPause.Enabled = false;//還沒開始讀不用暫停
                     btnStart.Enabled = true;//讀書時間功能打開
                     lblTime.ForeColor = Color.Black;//重置自體顏色
                     totalSecond = int.Parse(m) * 60;//先前把總秒數減完了，使用者要再使用就重置總秒數
