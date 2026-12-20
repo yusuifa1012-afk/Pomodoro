@@ -50,7 +50,7 @@
             lblTime.BackColor = SystemColors.Menu;
             lblTime.Font = new Font("Microsoft JhengHei UI", 36F, FontStyle.Regular, GraphicsUnit.Point, 136);
             lblTime.ImageAlign = ContentAlignment.MiddleRight;
-            lblTime.Location = new Point(153, 9);
+            lblTime.Location = new Point(126, 9);
             lblTime.Name = "lblTime";
             lblTime.Size = new Size(233, 69);
             lblTime.TabIndex = 0;
@@ -59,7 +59,7 @@
             // 
             // btnStart
             // 
-            btnStart.Location = new Point(149, 170);
+            btnStart.Location = new Point(122, 170);
             btnStart.Name = "btnStart";
             btnStart.Size = new Size(75, 29);
             btnStart.TabIndex = 1;
@@ -69,7 +69,7 @@
             // 
             // btnPause
             // 
-            btnPause.Location = new Point(230, 170);
+            btnPause.Location = new Point(203, 170);
             btnPause.Name = "btnPause";
             btnPause.Size = new Size(75, 29);
             btnPause.TabIndex = 2;
@@ -79,7 +79,7 @@
             // 
             // btnReset
             // 
-            btnReset.Location = new Point(311, 170);
+            btnReset.Location = new Point(284, 170);
             btnReset.Name = "btnReset";
             btnReset.Size = new Size(75, 29);
             btnReset.TabIndex = 3;
@@ -90,7 +90,7 @@
             // lbx
             // 
             lbx.FormattingEnabled = true;
-            lbx.Location = new Point(219, 240);
+            lbx.Location = new Point(192, 240);
             lbx.Name = "lbx";
             lbx.Size = new Size(198, 129);
             lbx.TabIndex = 4;
@@ -98,14 +98,14 @@
             // 
             // tbx
             // 
-            tbx.Location = new Point(121, 375);
+            tbx.Location = new Point(94, 375);
             tbx.Name = "tbx";
             tbx.Size = new Size(296, 33);
             tbx.TabIndex = 5;
             // 
             // btnOk
             // 
-            btnOk.Location = new Point(121, 340);
+            btnOk.Location = new Point(94, 340);
             btnOk.Name = "btnOk";
             btnOk.Size = new Size(92, 29);
             btnOk.TabIndex = 1;
@@ -116,7 +116,7 @@
             // lbl1
             // 
             lbl1.AutoSize = true;
-            lbl1.Location = new Point(149, 202);
+            lbl1.Location = new Point(122, 202);
             lbl1.Name = "lbl1";
             lbl1.Size = new Size(152, 25);
             lbl1.TabIndex = 6;
@@ -125,7 +125,7 @@
             // lblTotal
             // 
             lblTotal.AutoSize = true;
-            lblTotal.Location = new Point(317, 202);
+            lblTotal.Location = new Point(290, 202);
             lblTotal.Name = "lblTotal";
             lblTotal.Size = new Size(69, 25);
             lblTotal.TabIndex = 7;
@@ -134,7 +134,7 @@
             // lblMsg
             // 
             lblMsg.Font = new Font("Microsoft JhengHei UI", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 136);
-            lblMsg.Location = new Point(18, 128);
+            lblMsg.Location = new Point(-9, 128);
             lblMsg.Name = "lblMsg";
             lblMsg.Size = new Size(511, 35);
             lblMsg.TabIndex = 8;
@@ -148,7 +148,7 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(121, 240);
+            label1.Location = new Point(94, 240);
             label1.Name = "label1";
             label1.Size = new Size(92, 25);
             label1.TabIndex = 9;
@@ -158,7 +158,7 @@
             // 
             label2.Font = new Font("Microsoft JhengHei UI", 24F, FontStyle.Regular, GraphicsUnit.Point, 136);
             label2.ForeColor = Color.MediumSpringGreen;
-            label2.Location = new Point(102, 78);
+            label2.Location = new Point(75, 78);
             label2.Name = "label2";
             label2.Size = new Size(332, 45);
             label2.TabIndex = 10;
@@ -169,7 +169,7 @@
             // 
             AutoScaleDimensions = new SizeF(12F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(535, 429);
+            ClientSize = new Size(473, 429);
             Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(lblMsg);

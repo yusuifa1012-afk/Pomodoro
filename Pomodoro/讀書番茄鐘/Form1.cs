@@ -43,7 +43,7 @@ namespace 讀書番茄鐘
             totalSecond = int.Parse(m) * 60;
             porgress = int.Parse(m) * 60;
             totalSecondRest = int.Parse(r) * 60;
-            lblTime.Text = $"{m}：00";
+            lblTime.Text = $"{int.Parse(m):D2}：00";
         }
 
         private void btnReset_Click(object sender, EventArgs e)
@@ -73,7 +73,7 @@ namespace 讀書番茄鐘
             totalSecond = int.Parse(m) * 60;
             porgress = int.Parse(m) * 60;
             totalSecondRest = int.Parse(r) * 60;
-            lblTime.Text = $"{m}：00";
+            lblTime.Text = $"{int.Parse(m):D2}：00";
 
         }
 
@@ -131,7 +131,7 @@ namespace 讀書番茄鐘
                 btnStart.Enabled = false;//休息時間不用開始
                 totalSecondRest--;//總休息時間，每秒減一
                 lblTime.ForeColor = Color.Red;
-                lblMsg.Text = $"時間到！休息{r}分鐘吧！考試進步{get}分";//提示字
+                lblMsg.Text = $"時間到！休息{int.Parse(r):D2}分鐘吧！考試進步{get}分";//提示字
                 if (totalSecondRest > 0)//休息時間還沒到
                 {
                     porgress = int.Parse(r) * 60;//固定的總休息時間
@@ -162,7 +162,6 @@ namespace 讀書番茄鐘
             }
             lblTotal.Text = $"{allTime / 60:D2}：{allTime % 60:D2}";//使用者總讀書時數
         }
-
         private void lbx_DoubleClick(object sender, EventArgs e)
         {
             if(lbx.SelectedIndex != -1 ) lbx.Items.RemoveAt(lbx.SelectedIndex);
