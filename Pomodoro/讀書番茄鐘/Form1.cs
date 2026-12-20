@@ -126,9 +126,14 @@ namespace 讀書番茄鐘
                         lblTime.ForeColor = Color.Black;
 
                 }
+                if (totalSecond == 0)//上面totalSecond--剛好到0執行這裡發出聲音
+                {
+                    System.Media.SystemSounds.Beep.Play();
+                }
             }
             else//讀書時間到了
             {
+                
                 btnPause.Enabled = false;//休息時間不用暫停
                 btnStart.Enabled = false;//休息時間不用開始
                 totalSecondRest--;//總休息時間，每秒減一
@@ -147,6 +152,10 @@ namespace 讀書番茄鐘
                 }
                 else//休息時間到
                 {
+                    if (totalSecondRest == 0)//時間到發出聲音
+                    {
+                        System.Media.SystemSounds.Beep.Play();
+                    }
                     porgress = int.Parse(m) * 60;//接下來是讀書時間，換讀書時間的總秒數
                     label2.Text = "----------";//重置進度條
                     get++;//讀完一輪加一 給使用者紀錄讀幾輪
