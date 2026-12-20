@@ -28,7 +28,7 @@ namespace 讀書番茄鐘
             lblMsg.Text = "開始吧!";
             lblTime.BackColor = SystemColors.Menu;
             lbx.Text = null;
-            timer1.Interval = 100;
+            timer1.Interval = 1000;
             timer1.Enabled = false;
             btnPause.Enabled = false;
             if (int.TryParse(m, out mTry) && mTry > 0)
